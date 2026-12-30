@@ -44,9 +44,10 @@ function raicesPortada(ms) {
   const orilla = g => [cx + Math.cos(g * Math.PI / 180) * R * .97, cy + Math.sin(g * Math.PI / 180) * R * .97];
   const A = m ? [[24, .42], [44, .5], [66, .3], [112, .26], [128, .3], [154, .4], [205, .3], [228, .34], [312, .34], [338, .3]]   // grados y largo de cada raíz
     : [[6, .36], [30, .44], [55, .4], [82, .3], [104, .34], [146, .42], [170, .3], [196, .3], [222, .44], [246, .4], [270, .3], [296, .36], [320, .42], [344, .34]];
-  const z = m ? 12 : 34, TX = $$('.hero h1 span, .hero-t p, .hero-t .bt').map(e => [e.offsetLeft - z, e.offsetTop - z, e.offsetLeft + e.offsetWidth + z, e.offsetTop + e.offsetHeight + z]), tapa = (x, y) => TX.some(t => x > t[0] && y > t[1] && x < t[2] && y < t[3]);
-  for (const [g, l] of A) {   // cada raíz se acorta hasta que no toque las letras
+  const z = m ? 14 : 62, TX = $$('.hero h1 span, .hero-t p, .hero-t .bt').map(e => [e.offsetLeft - z, e.offsetTop - z, e.offsetLeft + e.offsetWidth + z, e.offsetTop + e.offsetHeight + z]), tapa = (x, y) => y > H - 12 || TX.some(t => x > t[0] && y > t[1] && x < t[2] && y < t[3]);
+  for (const [g, l] of A) {   // cada raíz se acorta hasta que no toque las letras ni se corte abajo
     const b = g * Math.PI / 180 + (r() - .5) * .5, p = orilla(g); let L = R * 2 * l; while (L > R * .12 && [1, .7, .45].some(k => tapa(p[0] + Math.cos(b) * L * k, p[1] + Math.sin(b) * L * k))) L *= .86;
+    if (L < R * .24) continue;   // muy corta parece una espina
     raiz(S, camino(p, [p[0] + Math.cos(b) * L, p[1] + Math.sin(b) * L], L * .3, r), R * .075, .8, r, 0, 2, 64, L * .5);
   }
   const p = orilla(m ? 140 : 122), K = m ? [p, [X + 14, p[1] + 40], [X - 6, p[1] + 128], [X - 4, (p[1] + H) / 2 + 60], [X, H]] : [p, [p[0] - 60, p[1] + 34], [(p[0] + X) / 2 - 26, H - 46], [X, H]];
