@@ -107,7 +107,7 @@ F.addEventListener('click', e => { const b = e.target.closest('[data-per]'); if 
 F.addEventListener('change', e => { if (e.target.name === 'modo') { const d = F.modo.value === 'domicilio'; $('.solo-reserva').hidden = d; $('.solo-domicilio').hidden = !d; $$('.solo-reserva input').forEach(x => x.disabled = d); F.direccion.required = d; } if (e.target.name === 'ocasion') pintaMesa(); });
 function mensaje() {
   const d = F.modo.value === 'domicilio', v = k => F[k].value.trim(), L = [d ? 'Hola, Raíz. Quiero pedir a domicilio.' : 'Hola, Raíz. Quiero reservar una mesa.', ''];
-  if (d) L.push('Dirección: ' + v('direccion')); else L.push('Día: ' + largo(dias[+F.dia.value]), 'Hora: ' + new Date('2000-01-01T' + F.hora.value).toLocaleTimeString('es-CO', {hour: 'numeric', minute: '2-digit', hour12: true}), 'Personas: ' + personas);
+  if (d) L.push('Dirección: ' + v('direccion')); else L.push('Día: ' + largo(dias[+F.dia.value]), 'Hora: ' + new Date('2000-01-01T' + F.hora.value).toLocaleTimeString('es-CO', {hour: 'numeric', minute: '2-digit', hour12: true}), 'Personas: ' + personas); if (!d && v('rincon')) L.push('Rincón: ' + v('rincon') + ', si está libre');
   L.push('Nombre: ' + v('nombre')); if (!d && v('ocasion')) L.push('Ocasión: ' + v('ocasion')); if (v('nota')) L.push('Nota: ' + v('nota'));
   if (mesa.length) L.push('', d ? 'Pedido:' : 'Nos gustaría probar:', ...mesa.map(x => `${x.q} × ${x.n}${x.d ? ' (' + x.d + ')' : ''}, ${plata(x.p * x.q)}`), 'Valor estimado: ' + plata(total()));
   L.push('', d ? '¿Me confirman el valor y el tiempo?' : '¿Me confirman si hay disponibilidad?'); return L.join('\n');
@@ -116,9 +116,6 @@ F.onsubmit = e => { e.preventDefault(); open(abreWa(mensaje()), '_blank', 'noope
 $$('[data-wa]').forEach(a => { a.href = abreWa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
 $('#datos').textContent = [RAIZ.direccion || 'Líbano, Tolima', RAIZ.horario].filter(Boolean).join('. ');
 $('#creditos').innerHTML = typeof CREDITOS === 'undefined' ? '' : CREDITOS;
-
-/* ---------- la portada gira apenas al bajar ---------- */
-if (!quieto) { const h = $$('.hero-p img'); let r = 0; addEventListener('scroll', () => { if (!r && scrollY < innerHeight * 1.2) r = requestAnimationFrame(() => { r = 0; h.forEach(i => i.style.setProperty('--r', scrollY)); }); }, {passive: true}); }
 
 new IntersectionObserver(e => { $('#flota').classList.toggle('ida', e[0].isIntersecting); }).observe($('#reserva'));
 pintaMesa(); ve(0, false); gira(); { const id = location.hash.slice(1); if (P[id]) { history.replaceState(null, '', location.pathname + location.search); ve(PLATOS.indexOf(P[id]), false); abre(id); } }

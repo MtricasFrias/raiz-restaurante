@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>RAÍZ, cocina italiana y parrilla en el Líbano, Tolima</title>
-<meta name="description" content="Pasta artesanal, parrilla y vinos en el Líbano, Tolima. Mira cómo se sirve cada plato, arma tu mesa y reserva por WhatsApp.">
-<meta name="theme-color" content="#2b2722">
+<meta name="description" content="Cocina gourmet en el Líbano, Tolima: pasta, parrilla y vinos. Mira cómo se sirve cada plato, arma tu mesa y reserva por WhatsApp.">
+<meta name="theme-color" content="#16120e">
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="RAÍZ. La mesa está servida">
-<meta property="og:description" content="Cocina italiana artesanal, parrilla y vinos en el Líbano, Tolima.">
+<meta property="og:description" content="Cocina gourmet en el Líbano, Tolima: pasta, parrilla y vinos.">
 <meta property="og:url" content="https://mtricasfrias.github.io/raiz-restaurante/">
 <meta property="og:image" content="https://mtricasfrias.github.io/raiz-restaurante/img/compartir.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icono.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="img/platos/pasta-casa.webp" fetchpriority="high">
+<link rel="preload" as="image" href="img/portada/pasta-casa.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Jost:wght@400;500&display=swap">
 <link rel="stylesheet" href="estilo.css">
@@ -27,24 +27,47 @@
 <a class="salta" href="#carta">Ir a la carta</a>
 
 <header class="tapa">
-  <a href="#inicio" aria-label="RAÍZ, inicio"><svg class="logo" viewBox="112 10 1270 486" aria-hidden="true"><use href="#nombre"/></svg></a>
-  <nav aria-label="Principal"><a class="ancho" href="#carta">Carta</a><a class="ancho" href="#bebidas">Vinos</a><a class="ancho" href="#local">El local</a><a href="#reserva">Reservar</a></nav>
+  <a href="#inicio" aria-label="RAÍZ, inicio"><svg class="logo" viewBox="112 10 1270 486" aria-hidden="true"><use href="#letras" x="112" y="10" width="1270" height="486"/><path class="tilde" fill="currentColor" d="M1019 19C1019 58 990 82 944 87 936 93 926 96 921 90 923 54 962 26 1019 19Z"/></svg></a>
+  <nav aria-label="Principal"><a class="ancho" href="#historia">Por qué Raíz</a><a href="#carta">Carta</a><a class="ancho" href="#bebidas">Vinos</a><a class="ancho" href="#local">El local</a><a href="#reserva">Reservar</a></nav>
 </header>
 
 <main id="inicio">
-  <section class="hero">
-    <div class="hero-p" aria-hidden="true">
-      <img src="img/platos/pasta-casa.webp" width="760" height="760" fetchpriority="high" alt="" style="--i:0;--g:-8;--v:.05;--mx:66;--my:76;--md:122;--x:70;--y:57;--d:92">
-      <img src="img/platos/mini-crepe.webp" width="760" height="760" alt="" style="--i:1;--g:14;--v:-.07;--mx:2;--my:97;--md:62;--x:46;--y:96;--d:46">
-      <img src="img/platos/tabla-raiz.webp" width="760" height="760" alt="" style="--i:2;--g:-20;--v:.09;--mx:104;--my:36;--md:46;--x:100;--y:31;--d:42">
-      <img class="ancho" src="img/platos/caprese.webp" width="760" height="760" alt="" style="--i:3;--g:30;--v:-.06;--x:101;--y:92;--d:50">
-      <img class="ancho" src="img/platos/panna-cotta.webp" width="760" height="760" alt="" style="--i:4;--g:0;--v:.08;--x:47;--y:3;--d:32">
-    </div>
+  <section class="hero" id="portada">
+    <div class="suelo" aria-hidden="true"><img src="img/portada/luz.webp" width="900" height="900" alt=""></div>
+    <canvas class="crece" id="r-hero" aria-hidden="true"></canvas>
+    <div class="redonda" id="redonda" aria-hidden="true"><div class="plano"><img src="img/portada/pasta-casa.webp" width="720" height="720" fetchpriority="high" alt=""></div></div>
+    <div class="orilla" id="orilla" role="group" aria-label="Platos servidos en la mesa"></div>
     <div class="hero-t">
-      <h1>La mesa está servida</h1>
-      <p>Cocina italiana artesanal, parrilla y vinos en el Líbano, Tolima.</p>
+      <h1><span>La mesa</span> <span>está servida</span></h1>
+      <p>Cocina gourmet en el Líbano, Tolima: pasta, parrilla y vinos.</p>
       <div class="bts"><a class="bt" href="#carta">Ver la carta</a><a class="bt linea" href="#reserva">Reservar</a></div>
     </div>
+  </section>
+
+  <section class="historia" id="historia" aria-labelledby="t-his">
+    <canvas class="crece" id="r-his" aria-hidden="true"></canvas>
+    <div class="porque">
+      <h2 id="t-his">¿Por qué Raíz?</h2>
+      <p>Nuestra carta abre con una promesa:</p>
+      <blockquote>«Con todo mi corazón y con toda mi alma los plantaré firmemente en esta tierra».<cite>Jeremías 32:41</cite></blockquote>
+      <p>Eso es echar raíz. Nosotros la echamos en el Líbano, con una mesa.</p>
+    </div>
+    <article class="razon">
+      <div class="hoja"><img src="img/local/hoja-pasta.webp" width="640" height="1088" loading="lazy" alt="Pasta de Raíz con parmesano y albahaca"></div>
+      <h3>Una mesa gourmet en el Líbano</h3><p>Pasta, parrilla y vino servidos como en las grandes mesas, sin salir del pueblo.</p>
+    </article>
+    <article class="razon">
+      <div class="hoja" data-clip="cafe"><img src="img/portada/cafe.webp" width="480" height="816" loading="lazy" alt="Café con crema sobre la mesa pintada de Raíz"></div>
+      <h3>Italia y esta tierra en un plato</h3><p>Nuestro tiramisú lleva espresso del Líbano. Así queremos cocinar: distinto y con algo de acá.</p>
+    </article>
+    <article class="razon">
+      <div class="hoja"><img src="img/local/hoja-letrero.webp" width="640" height="1088" loading="lazy" alt="Letrero dorado de Raíz sobre la pared verde del local"></div>
+      <h3>Que el paseo pase por aquí</h3><p>Queremos que el Líbano también se visite por lo que se come. Ven de paseo y quédate a la mesa.</p>
+    </article>
+    <article class="razon">
+      <div class="hoja"><img src="img/local/hoja-mesas.webp" width="640" height="1088" loading="lazy" alt="Mesa de Raíz con raíces doradas pintadas y sillas rojas"></div>
+      <h3>Una mesa llena mueve al pueblo</h3><p>Más gente comiendo aquí es más trabajo y más vida para el Líbano. Para eso también abrimos.</p>
+    </article>
   </section>
 
   <section class="carta" id="carta" aria-labelledby="t-carta">
@@ -60,22 +83,23 @@
   </section>
 
   <section class="almuerzo" aria-labelledby="t-alm">
-    <div><h2 id="t-alm">¿Vienes a almorzar?</h2><p>El menú del día cambia. Escríbenos y te contamos qué hay hoy.</p></div>
-    <a class="bt" data-wa="Hola, Raíz. ¿Cuál es el menú del día de hoy?" href="#reserva">Preguntar el menú</a>
+    <div class="dia" aria-hidden="true"><img src="img/platos/dia-sopa.webp" width="560" height="560" loading="lazy" alt=""><img src="img/platos/dia-seco.webp" width="560" height="560" loading="lazy" alt=""><img src="img/platos/dia-jugo.webp" width="560" height="560" loading="lazy" alt=""></div>
+    <div class="alm-t"><h2 id="t-alm">¿Vienes a almorzar?</h2><p>El menú del día cambia. Escríbenos y te contamos qué hay hoy.</p><a class="bt" data-wa="Hola, Raíz. ¿Cuál es el menú del día de hoy?" href="#reserva">Preguntar el menú</a></div>
   </section>
 
   <section class="bebidas" id="bebidas" aria-labelledby="t-beb">
-    <div class="cab"><h2 id="t-beb">Para acompañar</h2><p>Once vinos por copa o por botella, cervezas, sodas de fruta y café del Líbano.</p></div>
+    <div class="cab"><h2 id="t-beb">Para acompañar</h2><p>Once vinos por copa o por botella, cervezas, sodas de fruta y café del Líbano.</p>
+      <svg class="copa" id="copa" viewBox="486 330 800 930" aria-hidden="true"><clipPath id="c-copa"><path d="M754 499L748 509L755 515L725 608L707 690L706 750L715 789L745 835L824 896L837 911L927 911L1022 832L1047 797L1061 763L1061 683L1011 507L1000 498Z"/></clipPath><g clip-path="url(#c-copa)"><g class="nivel"><path class="ola honda" d="M300 0q75-26 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V3400H300Z"/><path class="ola" d="M300 6q75-26 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V3400H300Z"/><path class="espuma" d="M690 4q22-34 48-6 26-34 54-4 28-32 58 0 26-32 56 2 28-34 56 0 30-30 58 4 24-22 60 4V46H690Z"/></g></g><image href="img/arbol.svg" width="1792" height="1920"/></svg></div>
     <div id="cava"></div>
     <p class="legal">El exceso de alcohol es perjudicial para la salud. Prohíbese el expendio de bebidas embriagantes a menores de edad.</p>
   </section>
 
   <section class="local" id="local" aria-labelledby="t-loc">
-    <div class="cab"><h2 id="t-loc">Ladrillo viejo, lámparas de bambú y mesas negras</h2><p>Un lugar para quedarse conversando.</p></div>
-    <div class="fotos">
-      <img src="img/local/salon.webp" width="1500" height="1383" loading="lazy" alt="Salón de Raíz con muro de ladrillo a la vista, lámparas de bambú y mesas negras">
-      <img src="img/local/rincon.webp" width="1100" height="1468" loading="lazy" alt="Rincón verde con espejo redondo iluminado, sillas tejidas y piso de baldosa hidráulica">
-      <img src="img/local/mesa.webp" width="1200" height="895" loading="lazy" alt="Mesa negra de Raíz con el árbol del logo pintado">
+    <div class="cab"><h2 id="t-loc">Un lugar para quedarse conversando</h2><p>Se prenden las lámparas y la mesa queda lista. ¿En qué rincón te sientas?</p></div>
+    <div class="rincones" id="rincones">
+      <figure class="rincon" style="--fx:75%;--fy:18%"><img src="img/local/noche-salon.webp" width="1050" height="1400" loading="lazy" alt="Salón de Raíz con lámparas de bambú, muro coral y mesas negras"><img class="luces" src="img/local/noche-salon.webp" width="1050" height="1400" loading="lazy" alt=""><figcaption><h3>El salón</h3><p>Bajo las lámparas de bambú, para venir en grupo.</p><button class="bt" type="button" data-rincon="El salón">Reservar aquí</button></figcaption></figure>
+      <figure class="rincon" style="--fx:43%;--fy:29%"><img src="img/local/noche-espejo.webp" width="1050" height="1400" loading="lazy" alt="Rincón verde con espejo redondo iluminado, sillas tejidas y piso de baldosa de colores"><img class="luces" src="img/local/noche-espejo.webp" width="1050" height="1400" loading="lazy" alt=""><figcaption><h3>El rincón del espejo</h3><p>Sillas tejidas, baldosa de colores y el espejo encendido.</p><button class="bt" type="button" data-rincon="El rincón del espejo">Reservar aquí</button></figcaption></figure>
+      <figure class="rincon" style="--fx:52%;--fy:20%"><img src="img/local/noche-arco.webp" width="1050" height="1400" loading="lazy" alt="Mesa negra con el árbol de Raíz pintado, frente al arco cubierto de plantas"><img class="luces" src="img/local/noche-arco.webp" width="1050" height="1400" loading="lazy" alt=""><figcaption><h3>Junto al arco</h3><p>Las plantas del arco y la mesa con el árbol pintado.</p><button class="bt" type="button" data-rincon="Junto al arco">Reservar aquí</button></figcaption></figure>
     </div>
   </section>
 
@@ -98,11 +122,12 @@
             <label>Hora<input type="time" name="hora" step="900" required></label>
             <div class="campo"><span id="l-per">Personas</span><div class="paso" role="group" aria-labelledby="l-per"><button type="button" data-per="-1" aria-label="Una persona menos">−</button><output id="per">2</output><button type="button" data-per="1" aria-label="Una persona más">+</button></div></div>
           </div>
+          <fieldset><legend>Rincón</legend><div class="chips" id="rincon"><label><input type="radio" name="rincon" value="" checked><span>Donde haya</span></label><label><input type="radio" name="rincon" value="El salón"><span>El salón</span></label><label><input type="radio" name="rincon" value="El rincón del espejo"><span>El rincón del espejo</span></label><label><input type="radio" name="rincon" value="Junto al arco"><span>Junto al arco</span></label></div></fieldset>
           <label>Ocasión<select name="ocasion"><option value="">Ninguna en especial</option><option>Cumpleaños</option><option>Aniversario</option><option>Cita</option><option>Reunión de familia</option><option>Reunión de trabajo</option></select></label>
         </div>
         <label class="solo-domicilio" hidden>Dirección<input name="direccion" autocomplete="street-address"></label>
         <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
-        <label>Algo que debamos saber<textarea name="nota" rows="2" placeholder="Alergias, silla para bebé, mesa junto al ladrillo"></textarea></label>
+        <label>Algo que debamos saber<textarea name="nota" rows="2" placeholder="Alergias, silla para bebé, una fecha especial"></textarea></label>
         <button class="bt grande">Enviar por WhatsApp</button>
         <p class="nota">Se abre WhatsApp con el mensaje listo. La reserva queda firme cuando Raíz te responde.</p>
       </form>
@@ -111,11 +136,9 @@
 </main>
 
 <footer class="fin">
-  <img src="img/arbol.svg" width="120" height="129" alt="" loading="lazy">
-  <p class="lema">Sabores que conectan</p>
+  <div class="letrero" id="letrero" role="img" aria-label="RAÍZ. Sabores que conectan"><i class="oro o-arbol"></i><i class="oro o-nombre"></i><p class="oro-t" aria-hidden="true">Sabores que conectan</p></div>
   <p id="datos"></p>
   <p class="redes"><a data-wa="Hola, Raíz." href="#reserva">WhatsApp</a><a href="https://www.instagram.com/raiz_libano/" target="_blank" rel="noopener">Instagram</a></p>
-  <p class="verso">«Los plantaré firmemente en esta tierra». Jeremías 32:41</p>
   <p class="legal">Precios en pesos colombianos. La propina es voluntaria: puedes aceptarla, cambiarla o no darla. Las fotos de los platos son de referencia.</p>
   <details class="creditos"><summary>Créditos de fotos</summary><p id="creditos"></p></details>
 </footer>
@@ -129,9 +152,10 @@
   <button class="otra" id="otra" hidden>Ver otra vez</button>
 </dialog>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="nombre" viewBox="112 10 1270 486"><path fill="currentColor" fill-rule="evenodd" d="M118 112H288C356 112 394 142 394 191 394 238 358 269 296 273 344 318 404 390 462 432 518 468 582 472 652 445 596 484 522 494 464 474 398 451 346 386 300 330 280 305 262 283 240 276H204V392C204 408 213 415 240 417V421H118V417C143 415 153 408 153 392V142C153 126 143 118 118 117ZM204 126V266H272C318 266 338 238 338 194 338 150 314 126 268 124 246 124 224 124 204 126ZM660 94 786 380C796 402 808 414 834 416V420H706V416C732 414 742 404 733 382L700 291H588L558 374C550 398 558 411 584 413V418H498V413C524 411 536 400 546 374L650 116ZM642 154 593 280H695ZM926 112H1004V117C994 119 990 126 990 144V390C990 408 996 415 1010 417V420H922V417C935 415 941 408 941 390L938 144C938 126 936 119 926 117ZM1019 19C1019 58 990 82 944 87 936 93 926 96 921 90 923 54 962 26 1019 19ZM1122 110H1370V114L1181 409C1230 414 1284 418 1312 407 1344 393 1364 372 1377 342L1371 424 1108 420V416L1302 121C1254 117 1200 117 1168 126 1142 136 1130 160 1122 186Z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="letras" viewBox="112 10 1270 486"><path fill="currentColor" fill-rule="evenodd" d="M118 112H288C356 112 394 142 394 191 394 238 358 269 296 273 344 318 404 390 462 432 518 468 582 472 652 445 596 484 522 494 464 474 398 451 346 386 300 330 280 305 262 283 240 276H204V392C204 408 213 415 240 417V421H118V417C143 415 153 408 153 392V142C153 126 143 118 118 117ZM204 126V266H272C318 266 338 238 338 194 338 150 314 126 268 124 246 124 224 124 204 126ZM660 94 786 380C796 402 808 414 834 416V420H706V416C732 414 742 404 733 382L700 291H588L558 374C550 398 558 411 584 413V418H498V413C524 411 536 400 546 374L650 116ZM642 154 593 280H695ZM926 112H1004V117C994 119 990 126 990 144V390C990 408 996 415 1010 417V420H922V417C935 415 941 408 941 390L938 144C938 126 936 119 926 117ZM1122 110H1370V114L1181 409C1230 414 1284 418 1312 407 1344 393 1364 372 1377 342L1371 424 1108 420V416L1302 121C1254 117 1200 117 1168 126 1142 136 1130 160 1122 186Z"/></symbol><symbol id="nombre" viewBox="112 10 1270 486"><use href="#letras" x="112" y="10" width="1270" height="486"/><path fill="currentColor" d="M1019 19C1019 58 990 82 944 87 936 93 926 96 921 90 923 54 962 26 1019 19Z"/></symbol><clipPath id="hoja" clipPathUnits="objectBoundingBox"><path transform="scale(.001 .000588235)" d="M520 0C840 300 1010 640 1000 960C990 1330 780 1590 498 1700C230 1600 10 1340 0 980C-10 640 190 300 520 0Z"/></clipPath></svg>
 <script src="datos.js"></script>
 <script src="creditos.js"></script>
 <script src="app.js"></script>
+<script src="vivo.js"></script>
 </body>
 </html>

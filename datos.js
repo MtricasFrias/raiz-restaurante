@@ -7,7 +7,7 @@ const RAIZ = {
   dias: [4, 5, 6, 0],              // días que abren: 0 domingo, 1 lunes ... 6 sábado
 };
 
-const ACOMP = ['Papas rústicas', 'Vegetales salteados', 'Spaghetti al burro'];
+const ACOMP = ['Papas al horno', 'Vegetales salteados', 'Spaghetti al burro'];
 
 // n nombre · p precio · con precio con maridaje · l frase · i lo que lleva · v qué tomar · ac lleva acompañamiento a elección
 const PLATOS = [
@@ -32,8 +32,8 @@ const PLATOS = [
   {c: 'A la parrilla', id: 'pollo-limone', n: 'Pollo al limone', extra: '250 g', p: 28000, con: 53000, ac: 1, l: 'Pechuga a la parrilla con mantequilla de ajo, limón y alcaparras.', i: ['Vino blanco', 'Romero'], v: 'Santa Carolina Sauvignon Blanc o Altozano Verdejo'},
 
   {c: 'Mar y casa', id: 'salmon', n: 'Salmón al limón y finas hierbas', extra: '220 g', p: 39000, con: 64000, ac: 1, l: 'Piel crujiente, mantequilla avellanada y limón recién exprimido.', i: ['Alcaparras', 'Vino blanco', 'Finas hierbas'], v: 'Piccini Memoro Bianco o Ramón Bilbao Verdejo'},
-  {c: 'Mar y casa', id: 'burger-toscana', n: 'Hamburguesa Toscana', extra: 'Con papas rústicas', p: 24000, con: 34000, l: 'Res a la parrilla, provolone fundido, tocineta y pesto.', i: ['160 g de carne', 'Cebolla caramelizada', 'Pan brioche'], v: 'Amber Ale artesanal o Club Colombia Roja', cerveza: 1},
-  {c: 'Mar y casa', id: 'burger-tartufata', n: 'Hamburguesa Tartufata', extra: 'Con papas rústicas', p: 26000, con: 36000, l: 'Res, fontina, champiñones y mayonesa de trufa negra.', i: ['160 g de carne', 'Rúcula', 'Pan artesanal'], v: 'Porter o Stout artesanal, o Club Colombia Negra', cerveza: 1},
+  {c: 'Mar y casa', id: 'burger-toscana', n: 'Hamburguesa Toscana', extra: 'Con papas al horno', p: 24000, con: 34000, l: 'Res a la parrilla, provolone fundido, tocineta y pesto.', i: ['160 g de carne', 'Cebolla caramelizada', 'Pan brioche'], v: 'Amber Ale artesanal o Club Colombia Roja', cerveza: 1},
+  {c: 'Mar y casa', id: 'burger-tartufata', n: 'Hamburguesa Tartufata', extra: 'Con papas al horno', p: 26000, con: 36000, l: 'Res, fontina, champiñones y mayonesa de trufa negra.', i: ['160 g de carne', 'Rúcula', 'Pan artesanal'], v: 'Porter o Stout artesanal, o Club Colombia Negra', cerveza: 1},
   {c: 'Mar y casa', id: 'crepe-pollo', n: 'Crepe de pollo al pesto', p: 22000, con: 47000, l: 'Pechuga salteada, mozzarella, tomates secos y pesto.', i: ['Albahaca', 'Bechamel ligera'], v: 'Altozano Verdejo o Santa Carolina Sauvignon Blanc'},
   {c: 'Mar y casa', id: 'crepe-quesos', n: 'Crepe quattro formaggi', p: 23000, con: 48000, l: 'Gorgonzola, parmesano, fontina y mozzarella con nueces.', i: ['Champiñones al ajillo', 'Nueces tostadas'], v: 'Piccini Memoro Bianco o Santa Helena Carmenère'},
 
